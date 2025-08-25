@@ -1,0 +1,549 @@
+/* 汉化导航栏主要链接 */
+.navbar-nav .nav-item a[href="/home"]::before {
+  content: "首页";
+  visibility: visible;
+}
+.navbar-nav .nav-item a[href="/home"] {
+  visibility: hidden;
+}
+
+.navbar-nav .nav-item a[href="/games"]::before {
+  content: "游戏";
+  visibility: visible;
+}
+.navbar-nav .nav-item a[href="/games"] {
+  visibility: hidden;
+}
+
+.navbar-nav .nav-item a[href="/catalog"]::before {
+  content: "目录";
+  visibility: visible;
+}
+.navbar-nav .nav-item a[href="/catalog"] {
+  visibility: hidden;
+}
+
+.navbar-nav .nav-item a[href="/develop"]::before {
+  content: "开发";
+  visibility: visible;
+}
+.navbar-nav .nav-item a[href="/develop"] {
+  visibility: hidden;
+}
+
+/* 汉化 Others 下拉菜单标题 */
+.nav-item.dropdown a.dropdown-toggle::before {
+  content: "其他";
+  visibility: visible;
+}
+.nav-item.dropdown a.dropdown-toggle {
+  visibility: hidden;
+}
+
+/* 汉化 Others 下拉菜单项 */
+.dropdown-menu a[href*="/users/"][href$="/friends"]::before {
+  content: "好友";
+  visibility: visible;
+}
+.dropdown-menu a[href*="/users/"][href$="/friends"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/groups"]::before {
+  content: "群组";
+  visibility: visible;
+}
+.dropdown-menu a[href="/groups"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/users"]::before {
+  content: "用户";
+  visibility: visible;
+}
+.dropdown-menu a[href="/users"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/avatar"]::before {
+  content: "头像";
+  visibility: visible;
+}
+.dropdown-menu a[href="/avatar"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/messages"]::before {
+  content: "消息";
+  visibility: visible;
+}
+.dropdown-menu a[href="/messages"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/trade"]::before {
+  content: "交易";
+  visibility: visible;
+}
+.dropdown-menu a[href="/trade"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/library"]::before {
+  content: "库";
+  visibility: visible;
+}
+.dropdown-menu a[href="/library"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/download"]::before {
+  content: "下载";
+  visibility: visible;
+}
+.dropdown-menu a[href="/download"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/discourse/"]::before {
+  content: "论坛";
+  visibility: visible;
+}
+.dropdown-menu a[href="/discourse/"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="https://discord.gg/cDdneWefw5"]::before {
+  content: "Discord";
+  visibility: visible;
+}
+.dropdown-menu a[href="https://discord.gg/cDdneWefw5"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/switch-accounts"]::before {
+  content: "切换账号";
+  visibility: visible;
+}
+.dropdown-menu a[href="/switch-accounts"] {
+  visibility: hidden;
+}
+
+/* 汉化通知区域 */
+.dropdown-header span::before {
+  content: "通知";
+  visibility: visible;
+}
+.dropdown-header span {
+  visibility: hidden;
+}
+
+.text-muted p.mb-1::before {
+  content: "未找到内容";
+  visibility: visible;
+}
+.text-muted p.mb-1 {
+  visibility: hidden;
+}
+
+/* 汉化设置下拉菜单 */
+.dropdown-menu a[href="/settings"]::before {
+  content: "设置";
+  visibility: visible;
+}
+.dropdown-menu a[href="/settings"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/membership"]::before {
+  content: "会员";
+  visibility: visible;
+}
+.dropdown-menu a[href="/membership"] {
+  visibility: hidden;
+}
+
+.dropdown-menu a[href="/giftcard-redeem"]::before {
+  content: "兑换代码";
+  visibility: visible;
+}
+.dropdown-menu a[href="/giftcard-redeem"] {
+  visibility: hidden;
+}
+
+.dropdown-menu button[type="submit"]::before {
+  content: "退出";
+  visibility: visible;
+}
+.dropdown-menu button[type="submit"] {
+  visibility: hidden;
+}
+
+/* 汉化子导航栏链接 */
+.subnav-bar a[href*="/users/"][href$="/profile"]::before {
+  content: "个人资料";
+  visibility: visible;
+}
+.subnav-bar a[href*="/users/"][href$="/profile"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href*="/users/"][href$="/friends"]::before {
+  content: "好友";
+  visibility: visible;
+}
+.subnav-bar a[href*="/users/"][href$="/friends"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/users"]::before {
+  content: "用户";
+  visibility: visible;
+}
+.subnav-bar a[href="/users"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/avatar"]::before {
+  content: "头像";
+  visibility: visible;
+}
+.subnav-bar a[href="/avatar"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/messages"]::before {
+  content: "消息";
+  visibility: visible;
+}
+.subnav-bar a[href="/messages"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/groups"]::before {
+  content: "群组";
+  visibility: visible;
+}
+.subnav-bar a[href="/groups"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/trade"]::before {
+  content: "交易";
+  visibility: visible;
+}
+.subnav-bar a[href="/trade"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/library"]::before {
+  content: "库";
+  visibility: visible;
+}
+.subnav-bar a[href="/library"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/download"]::before {
+  content: "下载";
+  visibility: visible;
+}
+.subnav-bar a[href="/download"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="/discourse/"]::before {
+  content: "论坛";
+  visibility: visible;
+}
+.subnav-bar a[href="/discourse/"] {
+  visibility: hidden;
+}
+
+.subnav-bar a[href="https://discord.gg/cDdneWefw5"]::before {
+  content: "Discord";
+  visibility: visible;
+}
+.subnav-bar a[href="https://discord.gg/cDdneWefw5"] {
+  visibility: hidden;
+}
+
+/* 汉化 container 区域 */
+.container h4:not(.mt-4)::before {
+  content: "好友";
+  visibility: visible;
+}
+.container h4:not(.mt-4) {
+  visibility: hidden;
+}
+
+.container h4:nth-child(5)::before {
+  content: "为你推荐";
+  visibility: visible;
+}
+.container h4:nth-child(5) {
+  visibility: hidden;
+}
+
+.container h4:nth-child(7)::before {
+  content: "最近玩过";
+  visibility: visible;
+}
+.container h4:nth-child(7) {
+  visibility: hidden;
+}
+
+#launch-loading-bar p::before {
+  content: "Syntax 2 正在加载，准备开始游戏！";
+  visibility: visible;
+}
+#launch-loading-bar p {
+  visibility: hidden;
+}
+
+#launch-download-btn p::before {
+  content: "距离进入游戏仅差一步！";
+  visibility: visible;
+}
+#launch-download-btn p {
+  visibility: hidden;
+}
+
+#launch-download-btn a[href="/download"]::before {
+  content: "下载并安装 Syntax";
+  visibility: visible;
+}
+#launch-download-btn a[href="/download"] {
+  visibility: hidden;
+}
+
+/* 汉化 footer 区域 */
+#footer .col-4 p::before {
+  content: "synt2x.xyz 与 Roblox 公司及其任何子公司无关联或关系。";
+  visibility: visible;
+}
+#footer .col-4 p {
+  visibility: hidden;
+}
+
+#footerlist a[href="/terms"]::before {
+  content: "服务条款";
+  visibility: visible;
+}
+#footerlist a[href="/terms"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/privacy"]::before {
+  content: "隐私政策";
+  visibility: visible;
+}
+#footerlist a[href="/privacy"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="https://discord.gg/cDdneWefw5"]::before {
+  content: "Discord";
+  visibility: visible;
+}
+#footerlist a[href="https://discord.gg/cDdneWefw5"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/home"]::before {
+  content: "首页";
+  visibility: visible;
+}
+#footerlist a[href="/home"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/games"]::before {
+  content: "游戏";
+  visibility: visible;
+}
+#footerlist a[href="/games"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/catalog"]::before {
+  content: "目录";
+  visibility: visible;
+}
+#footerlist a[href="/catalog"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/develop"]::before {
+  content: "开发";
+  visibility: visible;
+}
+#footerlist a[href="/develop"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/settings"]::before {
+  content: "设置";
+  visibility: visible;
+}
+#footerlist a[href="/settings"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/currency-exchange"]::before {
+  content: "货币兑换";
+  visibility: visible;
+}
+#footerlist a[href="/currency-exchange"] {
+  visibility: hidden;
+}
+
+#footerlist a[href="/download"]::before {
+  content: "下载";
+  visibility: visible;
+}
+#footerlist a[href="/download"] {
+  visibility: hidden;
+}
+
+/* 汉化聊天按钮 */
+#chat-header span::before {
+  content: "聊天";
+  visibility: visible;
+}
+#chat-header span {
+  visibility: hidden;
+}
+
+/* 汉化游戏页面区域 */
+.w-100.ps-4.pe-4 .d-md-flex.align-items-center.w-100 h1:has(+ a[href="/games/trending/view"])::before {
+  content: "热门趋势";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-md-flex.align-items-center.w-100 h1:has(+ a[href="/games/trending/view"]) {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4:nth-child(3) h1:has(+ a[href="/games/popular/view"])::before {
+  content: "与好友同乐";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4:nth-child(3) h1:has(+ a[href="/games/popular/view"]) {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4:nth-child(5) h1:has(+ a[href="/games/popular/view"])::before {
+  content: "最受欢迎";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4:nth-child(5) h1:has(+ a[href="/games/popular/view"]) {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/top-rated/view"])::before {
+  content: "最高评分";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/top-rated/view"]) {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/playing-now/view"])::before {
+  content: "正在玩";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/playing-now/view"]) {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/upcoming/view"])::before {
+  content: "新星崛起";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/upcoming/view"]) {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/updated/view"])::before {
+  content: "最近更新";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 h1:has(+ a[href="/games/updated/view"]) {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-md-flex.align-items-center.w-100 a.text-decoration-none::before {
+  content: "查看全部";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-md-flex.align-items-center.w-100 a.text-decoration-none {
+  visibility: hidden;
+}
+
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 a.text-decoration-none::before {
+  content: "查看全部";
+  visibility: visible;
+}
+.w-100.ps-4.pe-4 .d-flex.align-items-center.mt-4 a.text-decoration-none {
+  visibility: hidden;
+}
+
+#game-search-form label::before {
+  content: "搜索";
+  visibility: visible;
+}
+#game-search-form label {
+  visibility: hidden;
+}
+
+#search-input::placeholder {
+  content: "搜索游戏...";
+}
+
+#search-results-title::before {
+  content: "游戏搜索结果";
+  visibility: visible;
+}
+#search-results-title {
+  visibility: hidden;
+}
+
+#search-back-button::before {
+  content: "返回游戏";
+  visibility: visible;
+}
+#search-back-button {
+  visibility: hidden;
+}
+
+#prev-page::before {
+  content: "上一页";
+  visibility: visible;
+}
+#prev-page {
+  visibility: hidden;
+}
+
+#page-info::before {
+  content: "第 1 页";
+  visibility: visible;
+}
+#page-info {
+  visibility: hidden;
+}
+
+#next-page::before {
+  content: "下一页";
+  visibility: visible;
+}
+#next-page {
+  visibility: hidden;
+}
+
+.carousel-container .text-secondary span::before {
+  content: "正在玩";
+  visibility: visible;
+}
+.carousel-container .text-secondary span {
+  visibility: hidden;
+}
